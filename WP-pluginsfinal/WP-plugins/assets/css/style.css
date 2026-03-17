@@ -1,0 +1,301 @@
+.tab {
+  cursor: pointer;
+  padding: 1.5rem 2rem;
+  display: inline-block;
+  border: 1px solid #BCBABA;
+  background-color: #F5F5F5;
+  text-align: center;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  margin-top:14px;
+  border-radius: 8px;
+  color: #333333;
+  font-weight: bold;
+  font-size:medium;
+  transition: all 0.3s ease;
+}
+
+.tab:hover {
+  background-color: #E0E0E0;
+  border-color: #492932;
+  color: #492932;
+  box-shadow: 2px 2px 10px rgba(0, 123, 255, 0.3);
+}
+
+.tab.active {
+  background-color: transparent;
+  border: none;
+  color: #BD10D4;
+  font-weight: bold;
+}
+
+.tab-pane {
+  display: none;
+  padding: 20px;
+  background-color: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  margin-top: 10px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+} 
+
+/* --------------------------------------------------------------------- */
+
+.button-container {
+  display: flex; /* Use flexbox for horizontal alignment */
+  gap: 10px; /* Add spacing between buttons */
+  justify-content: center;
+  padding: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #de7eef; 
+  color: white; 
+  border: none; 
+  border-radius: 5px; 
+  cursor: pointer; 
+}
+
+.btn:hover {
+  background-color: #8cb9e8; 
+}
+
+
+
+.Product-content {
+  font-size: 16px; /* Adjust font size as needed */
+  line-height: 1.6; /* Optional: Adjust line height for better readability */
+  color: #333; /* Optional: Change text color if needed */
+}
+
+.Cart-content{
+  font-size: 16px; 
+  line-height: 1.6; 
+  color: #333;
+
+}
+
+.Checkout-content{
+  font-size: 16px; 
+  line-height: 1.6; 
+  color: #333;
+
+}
+
+/* ------------------------------------------------------------------------- */
+.recently-viewed-products {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 20px !important;
+  justify-content: center !important;
+}
+
+.recently-viewed-products li {
+  list-style-type: none; /* Remove bullet points */
+  text-align: center; /* Center the content */
+  max-width: 200px; /* Limit the width of each product */
+  margin: 10px;
+}
+
+.recently-viewed-products li a {
+  display: block;
+  text-decoration: none; /* Remove underline from links */
+  color: inherit; /* Inherit color from the surrounding text */
+}
+
+.recently-viewed-products li img {
+  width: 100%; /* Make the product image fit the container */
+  height: auto; /* Maintain the aspect ratio of the image */
+  border-radius: 8px; /* Optional: Round the corners of the images */
+  margin-bottom: 10px; /* Space between image and name */
+}
+
+.recently-viewed-products li a:hover {
+  opacity: 0.8; /* Slight opacity effect on hover */
+}
+
+.new-arrival-badge {
+  background-color: #FF5733;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 99;
+  border-radius: 3px;
+}
+
+.popular-products {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+}
+
+.popular-products li {
+  margin: 10px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  width: calc(20% - 20px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.product-item img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.product-item p {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+.product-item span {
+  color: #777;
+}
+
+.related-products ul.products li.product img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 200px !important;
+  object-fit: cover !important;
+  border-radius: 8px !important;
+  transition: transform 0.3s ease-in-out !important, box-shadow 0.3s ease-in-out !important;
+}
+
+/* Hover effect */
+.related-products ul.products li.product:hover img {
+  transform: scale(1.05) !important;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+
+
+.epe-modal {
+  display: block;
+  position: fixed;
+  z-index: 99999;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+.epe-modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  width: 80%;
+  max-height: 80vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  position: relative;
+}
+.epe-close {
+  position: absolute;
+  top: 10px; right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+}
+.epe-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.epe-image {
+  flex: 1 1 150px;
+  text-align: center;
+}
+.epe-image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.Home-content {
+  background: linear-gradient(135deg, #fff1eb, #ace0f9);
+  padding: 50px 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+  margin: 30px auto;
+  max-width: 1000px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.Home-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  color: #a91fa1;
+  margin-bottom: 25px;
+  font-weight: 800;
+  text-shadow: 2px 2px #f4bfff;
+}
+
+.Home-content h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  color: #3b3b3b;
+  line-height: 1.8;
+  background: linear-gradient(to right, #bd10d4, #ff7eb9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 auto;
+  max-width: 850px;
+  font-weight: 600;
+}
+
+/* Optional animated background decor */
+.Home-content::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(circle, #ff7eb9, #bd10d4);
+  border-radius: 50%;
+  opacity: 0.2;
+  animation: float 6s infinite ease-in-out;
+}
+
+/* Fancy Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(20px); }
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  .Home-content {
+    padding: 30px 20px;
+  }
+
+  .Home-content h1 {
+    font-size: 32px;
+  }
+
+  .Home-content h2 {
+    font-size: 18px;
+  }
+}
+

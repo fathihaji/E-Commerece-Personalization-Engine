@@ -1,0 +1,124 @@
+<div class="container">
+  <div class="tabs">
+    <li class="tab active" data-tab="Home">Home</li>
+    <li class="tab" data-tab="Product">Product</li>
+    <li class="tab" data-tab="Cart">Cart</li>
+    <li class="tab" data-tab="Checkout">Checkout</li>
+  </div>
+
+  <div class="tab-content ">
+    <div id="Home" class="tab-pane active">
+      <div class="Home-content">
+        <h1 style="text-align: center; font-size: 40px; font-family: 'Times New Roman';" ><b>Welcome to our Personalization Engine</b> </h1><br><br>
+        <p><h2 style="text-align: center; font-size: 20px; font-family: sans-serif;">Personalization Engine plugin enhances an existing e-commerce platform by providing personalized
+          product recommendations. It uses the database  to
+          analyze user behavior, preferences, and purchase history, aiming to increase user
+          engagement and sales conversions.</h2>
+          </p>
+          <!-- <button id="showPastPurchases" class="button button-primary">Show Past Purchases</button> -->
+          <button id="view-purchase-popup" class="button button-primary"> Past Purchase </button>
+
+          <script>
+          document.getElementById("view-purchase-popup").addEventListener("click", function () {
+              // Redirect to the shop page
+              window.location.href = "/shop/?show_purchase_popup=true";
+          });
+          </script>
+
+          <div class="smart-search-container">
+            <input type="text" id="smart-search-input" placeholder="Search for products..." />
+            <button id="smart-search-btn">🔍</button>
+          </div>
+
+          <style>
+            
+          
+            #smart-search-input {
+              width: 300px;
+              padding: 10px 15px;
+              font-size: 16px;
+              border: 2px solid #caaaff;
+              border-radius: 8px;
+              outline: none;
+              transition: border-color 0.3s ease;
+            }
+          
+            #smart-search-input:focus {
+              border-color: #d3a3fa;
+            }
+          
+            #smart-search-btn {
+              padding: 10px 16px;
+              font-size: 16px;
+              background-color: #fcfafd;
+              color: white;
+              border: none;
+              border-radius: 8px;
+              cursor: pointer;
+              transition: background-color 0.3s ease;
+            }
+          
+            #smart-search-btn:hover {
+              background-color: #dfbdfd;
+            }
+          </style>
+          
+      </div>
+    </div>
+
+    <div id="Product" class="tab-pane">
+      <div class="Product-content">
+        <form id="product-options-form">
+          <h1><b>Personalize our Product page</b></h1>
+          <label><input type="radio" name="product_option" value="related-product"> Related Product on shop </label><br><br>
+          <label><input type="radio" name="product_option" value="recently_viewed"> Recently Viewed</label><br><br>
+          <!-- <label><input type="radio" name="product_option" value="new_arrival"> New Arrival</label><br><br> -->
+          <label><input type="radio" name="product_option" value="most_popular"> Most Popular</label><br><br>
+          <label><input type="radio" name="product_option" value="frequently_bought_together"> Frequently Bought Together</label><br><br>
+        </form>
+        <div class="button-container">
+          <button id="ok-product" class="btn">OK</button><br>
+          <button id="cancel-product" class="btn">Cancel</button>
+        </div>
+      </div>
+      <div id="product-content-result"></div>
+
+    </div>
+
+    <div id="Cart" class="tab-pane">
+      <div class="Cart-content">
+        <h1><b>Personalize our Cart Page</b></h1>
+        <form id="cart-option-form">
+          <label><input type="radio" name="cart_option" value="cart_related_product"> Related Product based on cart items</label><br><br>
+          <!-- <label><input type="radio" name="cart_option" value="cart_recently_viewed"> Recently Viewed</label><br><br> -->
+          <label><input type="radio" name="cart_option" value="cart_new_arrival"> Newly launched</label><br><br>
+          <label><input type="radio" name="cart_option" value="cart_most_popular"> Most Popular on cart</label><br><br>
+          <!-- <label><input type="radio" name="cart_option" value="cart_frequently_bought_together"> Frequently Bought Together</label><br><br> -->
+        </form>
+        <div class="button-container">
+          <button id="ok-cart" class="btn">OK</button><br>
+        <button id="cancel-cart" class="btn">Cancel</button>
+        </div>
+      </div>
+      <div id="cart-content-result"></div>
+    </div>
+  
+
+    <div id="Checkout" class="tab-pane">
+      <div class="Checkout-content">
+        <h1><b>Personalize our Checkout Page</b></h1>
+        <form id="cart-option-form">
+          <!-- <label><input type="radio" name="checkout_option" value="checkout_related_product"> Similar Product</label><br><br> -->
+          <label><input type="radio" name="checkout_option" value="checkout_recently_viewed"> Recently Viewed products</label><br><br>
+          <!-- <label><input type="radio" name="checkout_option" value="checkout_new_arrival"> New Arrival</label><br><br> -->
+          <label><input type="radio" name="checkout_option" value="checkout_most_popular">Popular  People Choice </label><br><br>
+          <label><input type="radio" name="checkout_option" value="checkout_frequently_bought_together"> Purchased Together </label><br><br>
+        </form>
+        <div class="button-container">
+          <button id="ok-checkout" class="btn">OK</button><br>
+        <button id="cancel-checkout" class="btn">Cancel</button>
+        </div>
+      </div>
+      <div id="checkout-content-result"></div>
+</div>
+
